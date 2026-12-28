@@ -283,7 +283,7 @@ window.addEventListener("message", event => {
     const path = decodeURIComponent(url.pathname.slice(1));
     if (url.origin === "https://bundle.invalid" && !url.search && hasOwn(pages, path)) {
       show(path);
-    } else if (isCatalogue(current) && url.href === "https://github.com/kanonundgigue/LOVECLIM-monitor#adding-an-experiment-type" && pages[current].includes('data-contribution-guide="true" href="'+url.href+'"')) {
+    } else if (isCatalogue(current) && url.href === "https://github.com/loveclim-monitor/LOVECLIM-monitor#adding-an-experiment-type" && pages[current].includes('data-contribution-guide="true" href="'+url.href+'"')) {
       window.location.assign(url.href);
     } else if (url.origin === "https://doi.org" && !url.username && !url.password && pages[current].includes('href="'+url.href+'"')) {
       window.location.assign(url.href);
